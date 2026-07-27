@@ -15,9 +15,9 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-              Full-spectrum software development studio based in Kenya. We build
-              and manage digital products for individuals, businesses, and
-              institutions — engineered to perform, scale, and deliver impact.
+              Kenya-based software engineering company specializing in custom software development,
+              enterprise systems, web and mobile applications, cloud solutions and ongoing technical support. 
+              We design, build, deploy and maintain reliable software for businesses, organizations and institutions.
             </p>
           </div>
           <div>
